@@ -1,0 +1,10 @@
+CHALLENGE FIAP 2026 - PARCERIA JOVI SMARTPHONE
+SPRINT 3 - COMPUTATIONAL THINKING WITH PYTHON
+PROJETO: JOVI SmartLens (Central de Leituras em Python)
+
+INTEGRANTES DO GRUPO:
+
+Joao Matheus Feliciano de Bueno - RM: 569850
+Pedro Viana - RM: 572971
+Lucas Kobayashi - RM: 569905
+Jhonathan Dourado - RM: 569568
